@@ -2,22 +2,22 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2026-12-30 14:16 (UTC+4)` · **CISA KEV versiyası:** `2026.12.29`
+> **Son yenilənmə:** `2026-12-31 02:59 (UTC+4)` · **CISA KEV versiyası:** `2026.12.30`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
 | CVE | Vendor / Product | Təsvir | Əlavə olunub | Son tarix |
 | --- | --- | --- | --- | --- |
+| [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | **PaperCut** / PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | 2027-01-02 |
+| [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | **PaperCut** / MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | 2026-12-30 | 2027-01-02 |
+| [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | **PaperCut** / NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | 2026-12-30 | 2027-01-13 |
+| [CVE-2026-160616](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) | **PaperCut** / PaperCut NG/MF | PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | 2026-12-30 | 2027-01-13 |
+| [CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) | **Broadcom** / VMware vCenter | Broadcom VMware vCenter OS Command Injection Vulnerability | 2026-12-30 | 2027-01-02 |
+| [CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) | **Trellix** / Trellix HX Console | Trellix HX Console Server-Side Request Forgery Vulnerability | 2026-12-30 | 2027-01-02 |
+| [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | **Trellix** / Trellix HX Console | Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-30 | 2027-01-02 |
+| [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | **Trellix** / Trellix HX Console | Trellix HX Console Authentication Bypass by Spoofing Vulnerability | 2026-12-30 | 2027-01-02 |
 | [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | **pluginsGLPI** / GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 |
 | [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | **Validator** / Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 |
-| [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | **CAREL** / boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | 2026-12-29 | 2027-01-01 |
-| [CVE-2020-15175](https://nvd.nist.gov/vuln/detail/CVE-2020-15175) | **GLPI Project / Teclib** / GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | 2026-12-29 | 2027-01-01 |
-| [CVE-2026-155261](https://nvd.nist.gov/vuln/detail/CVE-2026-155261) | **Rocket Software** / Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vul… | 2026-12-28 | 2026-12-31 |
-| [CVE-2026-152654](https://nvd.nist.gov/vuln/detail/CVE-2026-152654) | **SonicWall** / SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vul… | 2026-12-28 | 2026-12-31 |
-| [CVE-2026-139968](https://nvd.nist.gov/vuln/detail/CVE-2026-139968) | **Six Apart** / Movable Type | Six Apart Movable Type Code Injection Vulnerability | 2026-12-28 | 2026-12-31 |
-| [CVE-2026-156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) | **Quantum** / CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command V… | 2026-12-23 | 2026-12-26 |
-| [CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) | **Quantum** / CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | 2026-12-23 | 2026-12-26 |
-| [CVE-2026-144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) | **Six Apart** / Movable Type | Six Apart Movable Type Observable Discrepancy Vulnerability | 2026-12-23 | 2026-12-26 |
 
 ## 🔒 Cisco Security Advisories (PSIRT)
 
@@ -30,30 +30,30 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 📰 The Hacker News
 
+- [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html) `2026-12-30 19:18`
+- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) `2026-12-30 19:07`
+- [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) `2026-12-30 15:42`
 - [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) `2026-12-30 11:57`
 - [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) `2026-12-30 09:18`
 - [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) `2026-12-30 06:38`
-- [Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) `2026-12-29 20:11`
-- [Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html) `2026-12-29 20:11`
-- [QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough](https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html) `2026-12-29 20:07`
 
 ## 💻 BleepingComputer
 
-- [Coinbase says Christmas Day hack didn't affect customer funds](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) `2026-12-30 13:16`
-- [New BunkerBuster Linux kernel flaw lets attackers bypass firewalls](https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/) `2026-12-30 12:14`
-- [PaperCut patches seven flaws exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/) `2026-12-30 00:36`
-- [Hackers exploit critical RCE flaw in ByteDance AI agent](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) `2026-12-29 23:17`
-- [Wyoming declares state of emergency after flood of cyberattacks](https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/) `2026-12-29 20:32`
-- [Google confirms hackers stole Gemini 4 AI model code in breach](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) `2026-12-29 19:00`
+- [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) `2026-12-31 02:47`
+- [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) `2026-12-30 20:31`
+- [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) `2026-12-30 19:26`
+- [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) `2026-12-30 17:58`
+- [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) `2026-12-30 17:10`
+- [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/) `2026-12-30 16:51`
 
 ## 🕵️ Dark Reading
 
+- [Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) `2026-12-30 18:00`
 - [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac) `2026-12-30 06:00`
 - [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) `2026-12-29 18:30`
 - [Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention) `2026-12-29 18:00`
 - [A Tour of Hacktivism in the United States](https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states) `2026-12-28 18:30`
 - [Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?](https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation) `2026-12-28 18:00`
-- [The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting](https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting) `2026-12-24 18:30`
 
 ## 🌐 Packet Pushers (Networking)
 
