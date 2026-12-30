@@ -1,0 +1,41 @@
+name: Update Daily Security Digest
+
+on:
+  schedule:
+    # 09:00, 15:00, 21:00 Asia/Baku (UTC+4)
+    - cron: "0 5,11,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch feeds and update digest
+        run: python scripts/update_digest.py
+
+      - name: Commit and push if updated
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No new items — nothing to commit."
+            exit 0
+          fi
+
+          git config user.name "s3bu7i"
+          git config user.email "96132884+s3bu7i@users.noreply.github.com"
+
+          MSG=$(python -c "import json; s=json.load(open('data/state.json')); d=s['updated_baku'][:10]; n=s['new_items']; print(f'digest: {d} (+{n} new items)' if n else f'digest: {d} update')")
+          git add README.md archive/ data/
+          git commit -m "$MSG"
+          git push
