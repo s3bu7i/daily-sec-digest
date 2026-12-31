@@ -2,7 +2,7 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2026-12-31 02:59 (UTC+4)` · **CISA KEV versiyası:** `2026.12.30`
+> **Son yenilənmə:** `2026-12-31 16:49 (UTC+4)` · **CISA KEV versiyası:** `2026.12.30`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
@@ -30,21 +30,21 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 📰 The Hacker News
 
-- [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html) `2026-12-30 19:18`
-- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) `2026-12-30 19:07`
-- [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) `2026-12-30 15:42`
-- [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) `2026-12-30 11:57`
-- [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) `2026-12-30 09:18`
-- [Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html) `2026-12-30 06:38`
+- [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) `2026-12-31 15:54`
+- [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) `2026-12-31 12:51`
+- [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html) `2026-12-31 12:48`
+- [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) `2026-12-31 12:34`
+- [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) `2026-12-31 06:17`
+- [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) `2026-12-31 05:18`
 
 ## 💻 BleepingComputer
 
+- [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) `2026-12-31 12:15`
 - [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) `2026-12-31 02:47`
 - [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) `2026-12-30 20:31`
 - [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) `2026-12-30 19:26`
 - [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) `2026-12-30 17:58`
 - [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) `2026-12-30 17:10`
-- [26-year-old Linux glibc flaw gives hackers root on most distros](https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/) `2026-12-30 16:51`
 
 ## 🕵️ Dark Reading
 
