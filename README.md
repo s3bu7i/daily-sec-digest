@@ -2,12 +2,13 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2026-12-31 16:49 (UTC+4)` · **CISA KEV versiyası:** `2026.12.30`
+> **Son yenilənmə:** `2027-01-01 02:27 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
 | CVE | Vendor / Product | Təsvir | Əlavə olunub | Son tarix |
 | --- | --- | --- | --- | --- |
+| [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) | **Halo Service Solutions** / HaloPSA | Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel V… | 2026-12-31 | 2027-01-03 |
 | [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) | **PaperCut** / PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | 2026-12-30 | 2027-01-02 |
 | [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) | **PaperCut** / MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | 2026-12-30 | 2027-01-02 |
 | [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) | **PaperCut** / NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | 2026-12-30 | 2027-01-13 |
@@ -17,7 +18,6 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 | [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) | **Trellix** / Trellix HX Console | Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability | 2026-12-30 | 2027-01-02 |
 | [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) | **Trellix** / Trellix HX Console | Trellix HX Console Authentication Bypass by Spoofing Vulnerability | 2026-12-30 | 2027-01-02 |
 | [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | **pluginsGLPI** / GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 |
-| [CVE-2026-161211](https://nvd.nist.gov/vuln/detail/CVE-2026-161211) | **Validator** / Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | 2026-12-29 | 2027-01-01 |
 
 ## 🔒 Cisco Security Advisories (PSIRT)
 
@@ -30,30 +30,30 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 📰 The Hacker News
 
+- [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html) `2026-12-31 19:17`
 - [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) `2026-12-31 15:54`
 - [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) `2026-12-31 12:51`
 - [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html) `2026-12-31 12:48`
 - [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) `2026-12-31 12:34`
 - [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) `2026-12-31 06:17`
-- [Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html) `2026-12-31 05:18`
 
 ## 💻 BleepingComputer
 
+- [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) `2027-01-01 00:56`
+- [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/) `2026-12-31 20:14`
+- [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/) `2026-12-31 19:49`
+- [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/) `2026-12-31 18:45`
 - [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) `2026-12-31 12:15`
 - [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) `2026-12-31 02:47`
-- [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) `2026-12-30 20:31`
-- [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) `2026-12-30 19:26`
-- [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) `2026-12-30 17:58`
-- [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) `2026-12-30 17:10`
 
 ## 🕵️ Dark Reading
 
+- [Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security) `2026-12-31 18:30`
+- [The Good News: Cybersecurity's Bright Spots in 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026) `2026-12-31 18:00`
 - [Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) `2026-12-30 18:00`
 - [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac) `2026-12-30 06:00`
 - [3 AI Adoption Risks That Can Be Corrected — If You Act Now](https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now) `2026-12-29 18:30`
 - [Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention](https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention) `2026-12-29 18:00`
-- [A Tour of Hacktivism in the United States](https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states) `2026-12-28 18:30`
-- [Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?](https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation) `2026-12-28 18:00`
 
 ## 🌐 Packet Pushers (Networking)
 
