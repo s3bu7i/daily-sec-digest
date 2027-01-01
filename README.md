@@ -2,7 +2,7 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2027-01-01 17:20 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
+> **Son yenilənmə:** `2027-01-02 02:30 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
@@ -39,12 +39,12 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 💻 BleepingComputer
 
+- [New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/) `2027-01-01 17:31`
 - [Virginia declares state of emergency over escalating AI cyberattacks](https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/) `2027-01-01 00:56`
 - [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/) `2026-12-31 20:14`
 - [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/) `2026-12-31 19:49`
 - [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/) `2026-12-31 18:45`
 - [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/) `2026-12-31 12:15`
-- [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) `2026-12-31 02:47`
 
 ## 🕵️ Dark Reading
 

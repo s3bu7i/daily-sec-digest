@@ -1,6 +1,6 @@
 {
-  "updated_baku": "2027-01-01 17:20",
-  "new_items": 6,
+  "updated_baku": "2027-01-02 02:30",
+  "new_items": 1,
   "kev_version": "2026.12.31",
   "cisa_kev": [
     {
@@ -161,6 +161,11 @@
     ],
     "bleeping": [
       {
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "date": "2027-01-01 17:31"
+      },
+      {
         "title": "Virginia declares state of emergency over escalating AI cyberattacks",
         "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
         "date": "2027-01-01 00:56"
@@ -184,11 +189,6 @@
         "title": "New Vim flaw allows Linux, macOS command execution when opening files",
         "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
         "date": "2026-12-31 12:15"
-      },
-      {
-        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-        "date": "2026-12-31 02:47"
       }
     ],
     "darkreading": [
