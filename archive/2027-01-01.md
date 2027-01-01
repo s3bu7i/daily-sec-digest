@@ -2,7 +2,7 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2027-01-01 02:27 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
+> **Son yenilənmə:** `2027-01-01 17:20 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
@@ -30,12 +30,12 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 📰 The Hacker News
 
-- [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html) `2026-12-31 19:17`
-- [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) `2026-12-31 15:54`
-- [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) `2026-12-31 12:51`
-- [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html) `2026-12-31 12:48`
-- [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html) `2026-12-31 12:34`
-- [NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html) `2026-12-31 06:17`
+- [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) `2027-01-01 15:30`
+- [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) `2027-01-01 15:20`
+- [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) `2027-01-01 14:32`
+- [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) `2027-01-01 11:02`
+- [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) `2027-01-01 10:54`
+- [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html) `2027-01-01 09:47`
 
 ## 💻 BleepingComputer
 

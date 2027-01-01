@@ -1,6 +1,6 @@
 {
-  "updated_baku": "2027-01-01 02:27",
-  "new_items": 8,
+  "updated_baku": "2027-01-01 17:20",
+  "new_items": 6,
   "kev_version": "2026.12.31",
   "cisa_kev": [
     {
@@ -129,34 +129,34 @@
     ],
     "thn": [
       {
-        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-        "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-        "date": "2026-12-31 19:17"
+        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+        "date": "2027-01-01 15:30"
       },
       {
-        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-        "date": "2026-12-31 15:54"
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "date": "2027-01-01 15:20"
       },
       {
-        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-        "date": "2026-12-31 12:51"
+        "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+        "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+        "date": "2027-01-01 14:32"
       },
       {
-        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-        "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-        "date": "2026-12-31 12:48"
+        "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+        "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+        "date": "2027-01-01 11:02"
       },
       {
-        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-        "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-        "date": "2026-12-31 12:34"
+        "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+        "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+        "date": "2027-01-01 10:54"
       },
       {
-        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-        "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-        "date": "2026-12-31 06:17"
+        "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+        "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+        "date": "2027-01-01 09:47"
       }
     ],
     "bleeping": [
