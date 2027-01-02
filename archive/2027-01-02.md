@@ -2,7 +2,7 @@
 
 Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** və **Networking** xülasəsi (`09:00`, `15:00`, `21:00` Bakı vaxtı — GitHub Actions ilə).
 
-> **Son yenilənmə:** `2027-01-02 02:30 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
+> **Son yenilənmə:** `2027-01-02 15:51 (UTC+4)` · **CISA KEV versiyası:** `2026.12.31`
 
 ## 🚨 CISA Known Exploited Vulnerabilities (Son 10)
 
@@ -30,12 +30,12 @@ Avtomatik yenilənən kibertəhlükəsizlik, **CISA KEV/CVE**, **Cisco PSIRT** v
 
 ## 📰 The Hacker News
 
+- [New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction](https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html) `2027-01-02 05:52`
 - [AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count](https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html) `2027-01-01 15:30`
 - [ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates](https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html) `2027-01-01 15:20`
 - [Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) `2027-01-01 14:32`
 - [Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) `2027-01-01 11:02`
 - [Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) `2027-01-01 10:54`
-- [CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation](https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html) `2027-01-01 09:47`
 
 ## 💻 BleepingComputer
 
